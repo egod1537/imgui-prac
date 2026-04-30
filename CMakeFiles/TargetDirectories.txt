@@ -1,0 +1,3 @@
+/home/yang/proj/imgui-prac/build/CMakeFiles/imgui_prac.dir
+/home/yang/proj/imgui-prac/build/CMakeFiles/edit_cache.dir
+/home/yang/proj/imgui-prac/build/CMakeFiles/rebuild_cache.dir
